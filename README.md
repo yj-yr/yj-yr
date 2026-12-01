@@ -87,8 +87,10 @@ Research focus: **Multi-robot Cooperative Path Planning in Indoor Dynamic Enviro
 
 - **Hebei University of Science and Technology** — M.Eng. in Mechanical Engineering, 2024.09 – Present
   - Research: Multi-robot Cooperative Path Planning in Indoor Dynamic Environments
+  - **Core Courses**: Robot Perception Technology, Intelligent Sensing & Control Technology, Robotics Technology & Applications, Industrial Configuration & PLC Control, MATLAB Software & Engineering Applications, Numerical Analysis, Advanced Manufacturing Technology, Matrix Theory, etc.
 - **Anhui University of Technology** — B.Eng. in Mechanical Design, Manufacturing & Automation
-  - Core Courses: Mechanical Principles, Mechanical Design, 3D Software (CATIA/CAD/UG), Mechanical Manufacturing Equipment Design, CNC Programming & Machining, Mold Design, 3D Printing, Hydraulics & Pneumatics, etc.
+  - **Core Courses**: Mechanical Principles, Mechanical Design, 3D Software (CATIA/CAD/UG), Mechanical Manufacturing Equipment Design, CNC Programming & Machining, Mold Design, 3D Printing, Hydraulics & Pneumatics, etc.
+  - Thesis: Overall Transmission System Design of Rice Drying Machine
 
 ---
 
